@@ -28,6 +28,11 @@
             "automerge": false
         },
         {
+            "matchManagers": ["github-actions"],
+            "matchUpdateTypes": ["major"],
+            "automerge": true
+        },
+        {
             // LIBDAVE_VERSION in the Dockerfile must match the libdave godave was built against
             "matchPackageNames": ["github.com/disgoorg/godave{/,}**"],
             "automerge": false
