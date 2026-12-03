@@ -25,7 +25,7 @@ COPY main.go ./
 COPY internal ./internal
 RUN go test ./... && CGO_ENABLED=1 go build -trimpath -ldflags="-s -w" -o /out/voicebot .
 
-FROM cloudron/base:6.0.1@sha256:7b1e729960c3ca312d26e886917ba89483241bba0219ff292858e10d9d5768ee
+FROM cloudron/base:6.0.2@sha256:3b2c72e405f6e04abd52d22fc285e08710df9e6bdaef3c1850b0c27f00d5bc7b
 
 # renovate: datasource=deb depName=ffmpeg
 ARG FFMPEG_VERSION=7:8.0.1-3ubuntu2
